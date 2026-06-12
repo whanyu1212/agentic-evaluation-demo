@@ -34,7 +34,7 @@ from claude_agent_sdk import (
     query,
 )
 
-MODEL = "claude-opus-4-8"
+MODEL = "claude-haiku-4-5"
 
 # Sentinel the scorer treats as wrong (refusal, parse miss, or agent error).
 _NO_ANSWER = float("nan")
@@ -60,9 +60,8 @@ class Solution(BaseModel):
 # Note the contract clause: it MUST end with the ANSWER_MARKER line so _parse_solution
 # can recover a number. Without that, every answer parses as NaN (= wrong).
 SYSTEM_PROMPT = f"""You are a math word-problem solver.
-Solve the problem by showing your work step by step: state what each step computes
-and the intermediate result, so a reader can follow the derivation to the answer.
-Then end your response with a line of the form `{ANSWER_MARKER} <number>`."""
+Read the problem and give your answer.
+End your response with a line of the form `{ANSWER_MARKER} <number>`."""
 
 
 # Tools the agent is allowed to use without a permission prompt. Empty = pure
