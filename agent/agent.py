@@ -60,7 +60,8 @@ class Solution(BaseModel):
 # Note the contract clause: it MUST end with the ANSWER_MARKER line so _parse_solution
 # can recover a number. Without that, every answer parses as NaN (= wrong).
 SYSTEM_PROMPT = f"""You are a math word-problem solver.
-Read the problem and give your answer.
+First, restate the conditions the answer must satisfy. Then solve, showing each step.
+Finally, verify your answer by checking it against every one of those conditions.
 End your response with a line of the form `{ANSWER_MARKER} <number>`."""
 
 
