@@ -1,15 +1,15 @@
-{"id": "h01", "tier": "multi", "problem": "A pipe leaks 250 milliliters of water every 20 minutes. How many liters does it leak in 8 hours?", "answer": 6}
-{"id": "h02", "tier": "single", "problem": "A hiker walks 1.2 kilometers, then walks 800 meters more. What is the total distance walked, in meters?", "answer": 2000}
-{"id": "h03", "tier": "multi", "problem": "You have 3 bottles, each holding 1.5 liters. You pour all of it into cups that hold 250 milliliters each. How many cups can you fill?", "answer": 18}
-{"id": "h04", "tier": "multi", "problem": "A car travels at a constant 90 kilometers per hour. How many meters does it travel in 2 minutes?", "answer": 3000}
-{"id": "h05", "tier": "multi", "problem": "A school has 200 students. 3/5 of them ride the bus. Of the students who ride the bus, 1/4 take the express route. How many students take the express route?", "answer": 30}
-{"id": "h06", "tier": "multi", "problem": "Maria earns $1500 a month. She spends 40% on rent, then spends 25% of the remaining money on food. How many dollars does she have left after rent and food?", "answer": 675}
-{"id": "h07", "tier": "multi", "problem": "A rectangular garden is 12 meters by 8 meters. A 1-meter-wide path runs along the inside of all four edges. What is the area, in square meters, of the planted region inside the path?", "answer": 60}
-{"id": "h08", "tier": "multi", "problem": "Start with the number 64. Double it, then subtract 30, then halve the result. What number do you get?", "answer": 49}
-{"id": "h09", "tier": "multi", "problem": "Movie tickets cost $12.50 each. The theater runs a 'buy 4, get 1 free' deal. A group of 9 people goes. What is the total cost in dollars?", "answer": 100}
-{"id": "h10", "tier": "multi", "problem": "47 children are going on a trip. Each bus holds 12 children. How many buses are needed so that every child has a seat?", "answer": 4}
-{"id": "h11", "tier": "multi", "problem": "Liam started with 30 marbles. He lost 8 of them. Then his 4 friends each gave him 5 marbles. How many MORE marbles does Liam have now than he started with?", "answer": 12}
-{"id": "h12", "tier": "multi", "problem": "A ribbon is 7 meters long. You cut it into pieces that are 0.8 meters each. How many whole pieces can you cut?", "answer": 8}
-{"id": "h13", "tier": "multi", "problem": "$100.00 is split as evenly as possible among 7 people, giving each person a whole number of cents. How many cents are left over?", "answer": 4}
-{"id": "h14", "tier": "multi", "problem": "You buy 3 items that cost $0.30 each and pay with a $1 bill. How much change do you get back, in dollars?", "answer": 0.10}
-{"id": "h15", "tier": "multi", "problem": "The average of 5 numbers is 18. One of the numbers, which is 24, is removed. What is the average of the remaining 4 numbers?", "answer": 16.5}
+{"id": "r01", "tier": "multi", "problem": "Anna, Ben, and Cara have 66 marbles in total. Anna has twice as many as Ben. Cara has 6 more than Ben. How many marbles does Cara have?", "answer": 21}
+{"id": "r02", "tier": "multi", "problem": "A pencil and an eraser cost $1.10 together. The pencil costs $1.00 more than the eraser. How much does the eraser cost, in cents?", "answer": 5}
+{"id": "r03", "tier": "multi", "problem": "Two numbers add up to 50. Their difference is 14. What is the larger number?", "answer": 32}
+{"id": "r04", "tier": "multi", "problem": "A is three times B. A is also 12 more than C. B and C add up to 20. What is A?", "answer": 24}
+{"id": "r05", "tier": "multi", "problem": "A three-digit number has digits that sum to 14. Its tens digit is twice its units digit. Reversing its digits gives a number that is 198 less than the original. What is the original number?", "answer": 563}
+{"id": "r06", "tier": "multi", "problem": "A two-digit number has digits that sum to 11. Reversing its digits gives a number that is 27 more than the original. What is the original number?", "answer": 47}
+{"id": "r07", "tier": "multi", "problem": "Find the smallest three-digit number whose three digits are all different, that is even, and whose digits sum to 6.", "answer": 132}
+{"id": "r08", "tier": "multi", "problem": "A two-digit number equals 4 times the sum of its digits, and its two digits differ by exactly 2. What is the number?", "answer": 24}
+{"id": "r09", "tier": "multi", "problem": "A number is between 20 and 40. It is divisible by 3, and it is exactly one more than a multiple of 8. What is the number?", "answer": 33}
+{"id": "r10", "tier": "multi", "problem": "I am thinking of a number. If you double it and add 4, you get 28. The number is also greater than 10. What is the number?", "answer": 12}
+{"id": "r11", "tier": "multi", "problem": "Three consecutive whole numbers add up to 72. What is the middle number?", "answer": 24}
+{"id": "r12", "tier": "multi", "problem": "After a 15% discount, an item costs $51. The original price was a whole number of dollars. What was the original price, in dollars?", "answer": 60}
+{"id": "r13", "tier": "multi", "problem": "Anna is 160 cm tall. Ben is 10 cm taller than Anna. Cara is 15 cm shorter than Anna. Dan is 5 cm taller than Ben. How tall is Dan, in cm?", "answer": 175}
+{"id": "r14", "tier": "multi", "problem": "In a five-person race, Tom finished ahead of Sam, Sam ahead of Uma, Uma ahead of Rex, and Rex ahead of Pat. Points are awarded 5 for first place down to 1 for fifth. How many points does Uma score?", "answer": 3}
+{"id": "r15", "tier": "multi", "problem": "Three boxes weigh 27 kg in total. Box A weighs twice as much as Box B. Box C weighs 3 kg less than Box A. How many kilograms does Box C weigh?", "answer": 9}
