@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 eval/outputs.jsonl
 .env
+# uv: keep uv.lock committed for reproducible installs; ignore the cache only.
+.uv-cache/

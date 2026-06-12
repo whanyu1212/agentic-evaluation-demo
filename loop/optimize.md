@@ -28,10 +28,10 @@ these three guards are mandatory.
 ## Each round
 
 1. **RUN** the agent over the fixed eval set:
-   `python eval/run.py` (writes `eval/outputs.jsonl`).
+   `uv run eval/run.py` (writes `eval/outputs.jsonl`).
 
 2. **SCORE — numeric (cheap, always):**
-   `python eval/score_numeric.py` → read `accuracy` and the per-tier / per-failure
+   `uv run eval/score_numeric.py` → read `accuracy` and the per-tier / per-failure
    breakdown. If accuracy is far below target, you can note that the judge is
    unlikely to save the round, but still run it once so you have a reasoning signal.
 

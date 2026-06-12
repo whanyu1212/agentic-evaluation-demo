@@ -13,7 +13,7 @@ has something real to target). Swap in your own agent later — see *Reusing thi
 ## Layout
 
 ```
-agent/agent.py            # the agent under test — the loop EDITS this
+agent/agent.py            # the agent under test (Claude Agent SDK) — the loop EDITS this
 eval/
   dataset.jsonl           # 15 fixed word problems + ground-truth answers
   run.py                  # runs the agent over the dataset -> outputs.jsonl
@@ -24,19 +24,28 @@ loop/optimize.md          # the optimization loop spec (run→score→diagnose�
 
 ## Setup
 
+Dependencies are managed with [uv](https://docs.astral.sh/uv/). `uv` reads
+`pyproject.toml`, resolves against the committed `uv.lock`, and creates `.venv`
+automatically on first `uv run` — no manual venv or activation needed.
+
 ```bash
 cd ~/agent-eval-demo
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-export ANTHROPIC_API_KEY=sk-ant-...     # the agent calls Claude
+uv sync                                 # install deps from uv.lock into .venv
 ```
+
+The agent is built on the **Claude Agent SDK** (`claude_agent_sdk`), which drives
+the local Claude Code CLI. Authentication flows through the CLI — if you can run
+`claude` interactively you're already authenticated; otherwise `claude` will
+prompt you to log in (or set `ANTHROPIC_API_KEY`).
 
 ## Run it manually (one pass)
 
+`uv run` executes inside the project venv without activating it:
+
 ```bash
-python eval/run.py              # agent solves all 15 problems -> eval/outputs.jsonl
-python eval/score_numeric.py    # prints accuracy + per-tier failure breakdown
-python agent/agent.py "If a train goes 60 miles in 1.5 hours, how far in 4 hours?"  # single problem
+uv run eval/run.py              # agent solves all 15 problems -> eval/outputs.jsonl
+uv run eval/score_numeric.py    # prints accuracy + per-tier failure breakdown
+uv run agent/agent.py "If a train goes 60 miles in 1.5 hours, how far in 4 hours?"  # single problem
 ```
 
 The agent ships deliberately under-prompted so it starts *below* the benchmark —
