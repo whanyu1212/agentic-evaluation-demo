@@ -1,15 +1,5 @@
-{"id": "r01", "tier": "multi", "problem": "Anna, Ben, and Cara have 66 marbles in total. Anna has twice as many as Ben. Cara has 6 more than Ben. How many marbles does Cara have?", "answer": 21}
-{"id": "r02", "tier": "multi", "problem": "A pencil and an eraser cost $1.10 together. The pencil costs $1.00 more than the eraser. How much does the eraser cost, in cents?", "answer": 5}
-{"id": "r03", "tier": "multi", "problem": "Two numbers add up to 50. Their difference is 14. What is the larger number?", "answer": 32}
-{"id": "r04", "tier": "multi", "problem": "A is three times B. A is also 12 more than C. B and C add up to 20. What is A?", "answer": 24}
-{"id": "r05", "tier": "multi", "problem": "A three-digit number has digits that sum to 14. Its tens digit is twice its units digit. Reversing its digits gives a number that is 198 less than the original. What is the original number?", "answer": 563}
-{"id": "r06", "tier": "multi", "problem": "A two-digit number has digits that sum to 11. Reversing its digits gives a number that is 27 more than the original. What is the original number?", "answer": 47}
-{"id": "r07", "tier": "multi", "problem": "Find the smallest three-digit number whose three digits are all different, that is even, and whose digits sum to 6.", "answer": 132}
-{"id": "r08", "tier": "multi", "problem": "A two-digit number equals 4 times the sum of its digits, and its two digits differ by exactly 2. What is the number?", "answer": 24}
-{"id": "r09", "tier": "multi", "problem": "A number is between 20 and 40. It is divisible by 3, and it is exactly one more than a multiple of 8. What is the number?", "answer": 33}
-{"id": "r10", "tier": "multi", "problem": "I am thinking of a number. If you double it and add 4, you get 28. The number is also greater than 10. What is the number?", "answer": 12}
-{"id": "r11", "tier": "multi", "problem": "Three consecutive whole numbers add up to 72. What is the middle number?", "answer": 24}
-{"id": "r12", "tier": "multi", "problem": "After a 15% discount, an item costs $51. The original price was a whole number of dollars. What was the original price, in dollars?", "answer": 60}
-{"id": "r13", "tier": "multi", "problem": "Anna is 160 cm tall. Ben is 10 cm taller than Anna. Cara is 15 cm shorter than Anna. Dan is 5 cm taller than Ben. How tall is Dan, in cm?", "answer": 175}
-{"id": "r14", "tier": "multi", "problem": "In a five-person race, Tom finished ahead of Sam, Sam ahead of Uma, Uma ahead of Rex, and Rex ahead of Pat. Points are awarded 5 for first place down to 1 for fifth. How many points does Uma score?", "answer": 3}
-{"id": "r15", "tier": "multi", "problem": "Three boxes weigh 27 kg in total. Box A weighs twice as much as Box B. Box C weighs 3 kg less than Box A. How many kilograms does Box C weigh?", "answer": 9}
+{"id": "t01", "metric": "accuracy", "dataset_slug": "yasserh/titanic-dataset", "target": "Survived", "threshold": 0.78, "split_seed": 0, "note": "warm-up: binary survival prediction; needs impute Age + encode Sex/Embarked + drop leaky/id cols"}
+{"id": "t02", "metric": "accuracy", "dataset_slug": "yasserh/titanic-dataset", "target": "Survived", "threshold": 0.82, "split_seed": 7, "note": "harder bar on same data; rewards real feature engineering over a bare LogisticRegression"}
+{"id": "t03", "metric": "f1", "dataset_slug": "uciml/pima-indians-diabetes-database", "target": "Outcome", "threshold": 0.65, "split_seed": 0, "note": "class-imbalanced; F1 (not accuracy) so a majority-class baseline fails"}
+{"id": "t04", "metric": "roc_auc", "dataset_slug": "uciml/pima-indians-diabetes-database", "target": "Outcome", "threshold": 0.82, "split_seed": 7, "note": "AUC bar; needs probability outputs (predict_proba), not hard labels"}
+{"id": "t05", "metric": "accuracy", "dataset_slug": "uciml/red-wine-quality-cortez-et-al-2009", "target": "quality", "threshold": 0.62, "split_seed": 0, "note": "multi-class (quality 3-8); trap: agent must treat it as classification, not regression"}

@@ -1,0 +1,14 @@
+# Keep the build context lean — and CRITICALLY keep secrets out of the image.
+# .env carries ANTHROPIC_API_KEY + KAGGLE_* — it must NEVER be baked into a layer.
+# Creds are passed at `docker run` time via -e instead.
+.env
+.venv/
+__pycache__/
+*.pyc
+.git/
+# Generated eval artifacts — regenerated inside the container per run.
+eval/outputs.jsonl
+eval/workdirs/
+eval/.labels/
+eval/.kaggle_cache/
+.uv-cache/

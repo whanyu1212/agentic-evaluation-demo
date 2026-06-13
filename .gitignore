@@ -2,6 +2,10 @@
 __pycache__/
 *.pyc
 eval/outputs.jsonl
+eval/workdirs/
+eval/.labels/
+eval/.kaggle_cache/
+eval/results/
 .env
 # uv: keep uv.lock committed for reproducible installs; ignore the cache only.
 .uv-cache/
